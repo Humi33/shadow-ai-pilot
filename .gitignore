@@ -1,0 +1,19 @@
+# Secrets: never commit
+.env
+*.key
+
+# Raw logs stay on your laptop (they contain IPs, sites you visited, process lists)
+data/raw/
+*.sqlite
+*.db
+
+# Python / Jupyter clutter
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# These list every domain and app seen during the sessions: keep local
+results/unknown_indicators.csv
+results/llm_labels.csv

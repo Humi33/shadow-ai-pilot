@@ -1,0 +1,15 @@
+session,start,end,app,tool,is_ai,how,notes
+S1,2026-12-14 10:00,2026-12-14 10:06,ChatGPT web,chatgpt,yes,browser,asked 3 questions
+S1,2026-12-14 10:07,2026-12-14 10:13,Excel,none,no,desktop app,edited a sheet
+S1,2026-12-14 10:14,2026-12-14 10:20,Claude,claude,yes,browser,
+S1,2026-12-14 10:21,2026-12-14 10:27,Outlook,none,no,desktop app,
+S1,2026-12-14 10:28,2026-12-14 10:34,Perplexity,perplexity,yes,browser,
+S1,2026-12-14 10:35,2026-12-14 10:41,News site (bbc.com),none,no,browser,
+S1,2026-12-14 10:42,2026-12-14 10:47,Spotify,none,no,desktop app,
+S2,2026-12-14 14:00,2026-12-14 14:06,Gemini,gemini,yes,browser,
+S2,2026-12-14 14:07,2026-12-14 14:13,Teams or Zoom,none,no,desktop app,
+S2,2026-12-14 14:14,2026-12-14 14:20,Copilot,copilot,yes,browser,
+S2,2026-12-14 14:21,2026-12-14 14:27,Tableau,none,no,desktop app,
+S2,2026-12-14 14:28,2026-12-14 14:32,Python API call (api_call_test.py),anthropic_api,yes,script,
+S2,2026-12-14 14:33,2026-12-14 14:40,Ollama (local model),ollama,yes,local,
+S2,2026-12-14 14:41,2026-12-14 14:47,News site 2,none,no,browser,

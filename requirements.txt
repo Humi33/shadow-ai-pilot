@@ -1,0 +1,5 @@
+psutil>=5.9
+pandas>=2.0
+jupyter
+anthropic>=0.70
+python-dotenv>=1.0
